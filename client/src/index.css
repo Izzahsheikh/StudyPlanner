@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* React Calendar overrides */
+.react-calendar {
+  @apply w-full border-0 bg-transparent font-sans;
+}
+.react-calendar__navigation button {
+  @apply text-gray-700 dark:text-gray-200 font-semibold hover:bg-blue-50 dark:hover:bg-gray-700 rounded-lg;
+}
+.react-calendar__month-view__weekdays__weekday abbr {
+  @apply no-underline text-gray-500 dark:text-gray-400 font-medium text-xs;
+}
+.react-calendar__tile {
+  @apply rounded-lg text-gray-700 dark:text-gray-200 hover:bg-blue-50 dark:hover:bg-gray-700 transition-colors;
+}
+.react-calendar__tile--now {
+  @apply bg-blue-100 dark:bg-blue-900/40 font-bold;
+}
+.react-calendar__tile--active,
+.react-calendar__tile--active:enabled:hover {
+  @apply bg-blue-600 text-white;
+}
+.has-tasks {
+  @apply relative;
+}
+.has-tasks::after {
+  content: '';
+  @apply absolute bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-blue-500 rounded-full;
+}
+
+/* Reusable form utilities */
+.input {
+  @apply w-full px-3 py-2.5 rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-white text-sm placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition;
+}
+.label {
+  @apply block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1;
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { @apply bg-transparent; }
+::-webkit-scrollbar-thumb { @apply bg-gray-300 dark:bg-gray-600 rounded-full; }
